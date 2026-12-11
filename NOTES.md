@@ -1,10 +1,10 @@
-Gemfall 1.0.2
+Gemfall 1.0.3
 
-- Smoother animations throughout: the next gem slides into the launcher, gems trade places on a swap, loose gems drop quickly and naturally, and a gem caught by a void spirals into it.
-- The laser now fires a beam and the fireball burns through gems as it reaches them.
-- The board settles fully before the next shot, and the aim guide fades back in.
-- A charge-up before the opening's burst, an unbroken sky from the opening into the menus, and menu buttons that glide between choices.
-- Scores pop in, results count up and stars burst as they land; every trophy now shows its own emblem.
-- Music loops without a click, and sound effects are balanced against each other.
+- Time Attack scores fixed: a cleared board no longer adds a huge bonus for unused shots.
+- A gem glides the last little way into its cell, so it never jumps on landing (most noticeable in Sky Gardens' clouds).
+- The computer in Versus now builds towards matches, so every game ends with a winner.
+- Losing is clearer: gems over the line flare red, the board dims, and the danger line pulses harder as gems close in.
+- Endless, Time Attack and Zen show a "cleared" banner between boards; the next board follows sooner.
+- Moving between worlds on the map slides smoothly; junk in Versus pops in one gem at a time.
 
 Installs over the earlier version and keeps everything.
