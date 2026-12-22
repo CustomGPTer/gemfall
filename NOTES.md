@@ -1,10 +1,11 @@
-Gemfall 1.0.3
+Gemfall 1.0.4
 
-- Time Attack scores fixed: a cleared board no longer adds a huge bonus for unused shots.
-- A gem glides the last little way into its cell, so it never jumps on landing (most noticeable in Sky Gardens' clouds).
-- The computer in Versus now builds towards matches, so every game ends with a winner.
-- Losing is clearer: gems over the line flare red, the board dims, and the danger line pulses harder as gems close in.
-- Endless, Time Attack and Zen show a "cleared" banner between boards; the next board follows sooner.
-- Moving between worlds on the map slides smoothly; junk in Versus pops in one gem at a time.
+- Saved progress is checked before a USB restore, with a copy kept in case it fails.
+- Fixed a crash when a second player joined Versus, and levels not loading in some phone and TV languages.
+- Time Attack no longer ends early, and Endless counts your last board's points.
+- Phone remotes stay connected when idle and keep their player slot. Turning off the phone remote ends every connection.
+- The aim guide matches the shot, and fine aim stays put when you change the remote's layout.
+- Versus pauses after standby, and updates never interrupt a game.
+- Zen has no shot limit at all, and a higher score is kept even with fewer stars.
 
 Installs over the earlier version and keeps everything.
