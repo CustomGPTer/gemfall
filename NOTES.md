@@ -1,9 +1,12 @@
-Gemfall 1.0.6
+Gemfall 1.0.7: steadier phones, and games that wait for you.
 
-- When a new version is out, a box comes up on Home by itself. Update now downloads it, checks it and puts it in. Later puts the box away until the next time you open Gemfall.
-- Gemfall now looks for a new version every time you open it, and every hour while it's left on Home. If the TV has no internet yet, it tries again a minute later.
-- A game is never interrupted: the box waits until you're back on Home. If the demo is playing, Home comes back to show it.
-- The box shows the download and the install as they happen, and says why if something goes wrong.
-- The update button on Home opens the same box. On Android 12 and later, updates can still go in by themselves after you close Gemfall.
+- **Lost phones are noticed quickly.** If the Wi-Fi drops, the TV and the phone remote both know within about eight seconds, and the phone keeps trying until it's back.
+- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the game pauses until you carry on.
+- **The join code appears by itself** if the TV gets on the Wi-Fi after the game is opened. Before, you had to leave and come back.
+- **The TV's own screensaver can start** after five minutes with no game going and nobody pressing anything.
 
-Installs over the earlier version and keeps everything. No new permissions.
+Everything saved on the TV stays when you update.
+
+Android TV, Google TV or Fire TV, Android 10 or later. Free, with no adverts and no tracking.
+
+Details and downloads: https://torusapps.com/gemfall/
